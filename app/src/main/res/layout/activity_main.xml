@@ -2,85 +2,92 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#90ee90"
+    android:background="@color/white"
     tools:context=".MainActivity">
 
-
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Wizyta u weterynarza"
-        android:padding="10dp"
-        android:background="#2e8b57"
-        android:textSize="32sp"
-        />
+        android:background="@color/purple"
+        android:text="Galeria zwierzakow"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="30dp" />
 
-    <EditText
-        android:id="@+id/editTextTextPersonName"
+    <ImageView
+        android:id="@+id/imageView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="textPersonName"
-        android:hint="Imię i nazwisko właściciela" />
-
-    <TextView
-        android:id="@+id/textView"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Gatunek" />
-
-    <ListView
-        android:id="@+id/listViewZwierzeta"
-        android:layout_width="match_parent"
-
-        android:layout_height="wrap_content"></ListView>
-
-
-
+        app:srcCompat="@drawable/zdj1" />
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal">
+        android:layout_height="wrap_content">
 
-        <TextView
-            android:id="@+id/textView2"
+        <Button
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="Ile ma lat: 0" />
+            android:text="PREV"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/purple"
+            android:id="@+id/prev"/>
 
-        <SeekBar
-            android:id="@+id/seekBar"
+        <Button
+            android:id="@+id/next"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_weight="2"
-            android:max="20"/>
+            android:layout_marginLeft="230dp"
+            android:backgroundTint="@color/purple"
+            android:text="NEXT"
+            android:textColor="@color/white" />
+
     </LinearLayout>
 
-    <EditText
-        android:id="@+id/editTextTextPersonName2"
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="ktory obraz wyswietlic?"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:id="@+id/ktoryObraz"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Ustaw tlo rozowe"/>
+
+        <Switch
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/tloRozowe"/>
+
+    </LinearLayout>
+
+    <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="textPersonName"
-        android:text="Name" />
-
-    <EditText
-        android:id="@+id/editTextTime"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:ems="10"
-        android:text="16:00"
-        android:inputType="time" />
-
-    <Button
-        android:id="@+id/button"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Ok" />
+        android:layout_marginTop="313dp"
+        android:text="Autor: Aleksander Ślimok"
+        android:textColor="@color/white"
+        android:background="@color/purple"/>
 
 </LinearLayout>
